@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Margarine';
+    src: url('Margarine-Regular.ttf');
+}
+
+body {
+    color: white;
+    background-color: black;
+    font-family: "Margarine";
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+header {
+    margin: 30px;
+    text-align: center;
+}
+
+#evhelp {
+    height: fit-content;
+    width: fit-content;
+    margin: auto;
+    padding: 20px;
+}
+
+.homeCube {
+    display: flex;
+    flex-direction: column;
+    transition: .4s;
+    border: 4px solid white;
+    padding: 10px;
+    height: 20vh;
+}
+
+.homeCube p {
+    margin-top: auto;
+}
+
+.homeCube:hover {
+    background-color: white;
+    color: black;
+}
+
+.homeCube img {
+    transition: .4s;
+    max-height:90%;
+    max-width:90%;
+    margin: auto;
+}
+
+.homeCube:hover img {
+    filter: blur(1px) saturate(250%);
+}
+
+#cubes {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+input, button {
+    background-color: black;
+    color: white;
+    border: 4px solid white;
+    padding: 8px;
+}
+
+#wikiSearch {
+    flex-grow: 1;
+}
+
+#search {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    cursor: pointer;
+}
+
+#searchButton, #shortenerButton {
+    width: auto;
+}
